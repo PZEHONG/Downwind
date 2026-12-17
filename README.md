@@ -19,4 +19,8 @@
 - `meadow.js` 生成树丛、野花和草叶。
 - `textures.js` 内嵌人物和远景纹理。
 
-人物与远景取自[《追风少年》动态壁纸](https://haowallpaper.com/homeViewLook/17497149466856832)。原素材的再分发授权尚未确认，本仓库用于个人备份。
+## 许可
+
+原创程序代码（`index.html`、`flight.js`、`landscape.js`、`meadow.js`）采用 [MIT 许可证](LICENSE)。使用、修改或分发这些代码时，请保留版权声明和许可证文本。
+
+人物与远景取自[《追风少年》动态壁纸](https://haowallpaper.com/homeViewLook/17497149466856832)。`textures.js`、`cover.jpg` 和 `Downwind.zip` 中包含的第三方美术素材由原权利人保留权利，不在 MIT 许可范围内。原素材的再分发授权尚未确认，如需复用，请先取得相应授权或替换为自己的素材。
